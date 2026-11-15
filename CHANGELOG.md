@@ -4,12 +4,35 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-09-28)
+## Unreleased (2026-11-15)
 
 <section class="features">
 
 ### Features
 
+-   [`dcf6e6a`](https://github.com/stdlib-js/stdlib/commit/dcf6e6adf19e93db2d6e8931f9b511442f90286b) - add C implementation for stats/base/dists/kumaraswamy/pdf
+-   [`f24ac29`](https://github.com/stdlib-js/stdlib/commit/f24ac296bb5455bb6d4df9428cc6d513c60be940) - add C implementation for `stats/base/dists/t/cdf` [(#14693)](https://github.com/stdlib-js/stdlib/pull/14693)
+-   [`16cbdd1`](https://github.com/stdlib-js/stdlib/commit/16cbdd1b583a02b71073d54b0be447865ab3d92e) - add C implementation for `stats/base/dists/f/cdf` [(#14692)](https://github.com/stdlib-js/stdlib/pull/14692)
+-   [`c36cc64`](https://github.com/stdlib-js/stdlib/commit/c36cc641cd521406e2ad821691962693267a2d78) - add C implementation for `stats/base/dists/betaprime/logcdf` [(#14676)](https://github.com/stdlib-js/stdlib/pull/14676)
+-   [`b36d46a`](https://github.com/stdlib-js/stdlib/commit/b36d46acd2de78ad455c8691056d9a02c9f949a1) - add C implementation for `stats/base/dists/t/logcdf` [(#14694)](https://github.com/stdlib-js/stdlib/pull/14694)
+-   [`e2dd9ec`](https://github.com/stdlib-js/stdlib/commit/e2dd9ec9ae82431ef4d3e9e355e2e5ac4fd91687) - add C implementation for `stats/base/dists/poisson/quantile` [(#14731)](https://github.com/stdlib-js/stdlib/pull/14731)
+-   [`5fc7eb7`](https://github.com/stdlib-js/stdlib/commit/5fc7eb73c70d2d792732b1de36699fb754b41b6c) - add C implementation for `stats/base/dists/negative-binomial/quantile` [(#14730)](https://github.com/stdlib-js/stdlib/pull/14730)
+-   [`27712bc`](https://github.com/stdlib-js/stdlib/commit/27712bc66f4cf30f6f378b83e40a0b2c771caeee) - add C implementation for `stats/base/dists/negative-binomial/pmf` [(#14738)](https://github.com/stdlib-js/stdlib/pull/14738)
+-   [`25b78b3`](https://github.com/stdlib-js/stdlib/commit/25b78b3fe465eceaee9a237e2c4839a4cf23de78) - add C implementation for `stats/base/dists/betaprime/cdf` [(#14675)](https://github.com/stdlib-js/stdlib/pull/14675)
+-   [`dda96ac`](https://github.com/stdlib-js/stdlib/commit/dda96accb0f858538befc379ae0820da3b9af4b2) - add C implementation for `stats/base/dists/erlang/quantile` [(#14661)](https://github.com/stdlib-js/stdlib/pull/14661)
+-   [`53bcb81`](https://github.com/stdlib-js/stdlib/commit/53bcb8178d63c62ee80f1943c985e4680918dbb0) - add C implementation for `stats/base/dists/chi/quantile` [(#14660)](https://github.com/stdlib-js/stdlib/pull/14660)
+-   [`6f96b57`](https://github.com/stdlib-js/stdlib/commit/6f96b57e6ce6f2e1ca0ca3b4a8f0fb3a67a58e2a) - add C implementation for `stats/base/dists/negative-binomial/cdf` [(#14729)](https://github.com/stdlib-js/stdlib/pull/14729)
+-   [`44c5b45`](https://github.com/stdlib-js/stdlib/commit/44c5b45f2a0904ab5208e0dd89d8dc718aaa475a) - add C implementation for `stats/base/dists/chisquare/median` [(#14659)](https://github.com/stdlib-js/stdlib/pull/14659)
+-   [`cd8a679`](https://github.com/stdlib-js/stdlib/commit/cd8a679d4c52866b6e973ee7bd14e152ec0d977e) - add C implementation for `stats/base/dists/chisquare/quantile` [(#14658)](https://github.com/stdlib-js/stdlib/pull/14658)
+-   [`9a6a4a1`](https://github.com/stdlib-js/stdlib/commit/9a6a4a1eab8d79aa9aae1aaab3ef34cacff7d525) - add C implementation for `stats/base/dists/t/quantile` [(#15411)](https://github.com/stdlib-js/stdlib/pull/15411)
+-   [`93262c2`](https://github.com/stdlib-js/stdlib/commit/93262c260032936836c2eb5d20470d40e01febdc) - add C implementations for beta prime and F distribution quantile [(#15388)](https://github.com/stdlib-js/stdlib/pull/15388) [(#15410)](https://github.com/stdlib-js/stdlib/pull/15410)
+-   [`4f9e737`](https://github.com/stdlib-js/stdlib/commit/4f9e73706fb735dd6214ab910db97be8e5c0c459) - add C implementation for `stats/base/dists/gamma/quantile` [(#14657)](https://github.com/stdlib-js/stdlib/pull/14657)
+-   [`141692a`](https://github.com/stdlib-js/stdlib/commit/141692ab9d3a2009e0386684707206b5c7c2e2f2) - add C implementation for `stats/base/dists/beta/median` [(#15387)](https://github.com/stdlib-js/stdlib/pull/15387)
+-   [`fc129b4`](https://github.com/stdlib-js/stdlib/commit/fc129b4a89ae438c8b6f5b3bef0bcf5708ce8298) - add C implementation for `math/base/special/betaincinv` [(#15384)](https://github.com/stdlib-js/stdlib/pull/15384)
+-   [`cb621b2`](https://github.com/stdlib-js/stdlib/commit/cb621b27a82a04c6d47ad1810dd915a96cec82f6) - add C implementation for `stats/base/ndarray/sminsorted` [(#14358)](https://github.com/stdlib-js/stdlib/pull/14358)
+-   [`a714274`](https://github.com/stdlib-js/stdlib/commit/a714274083b3db45b0bebdf83f25be5ebfcb07a5) - add C implementation for `stats/base/ndarray/smediansorted` [(#15270)](https://github.com/stdlib-js/stdlib/pull/15270)
+-   [`973326d`](https://github.com/stdlib-js/stdlib/commit/973326deb89a2bdda26e2dc7746310beb8705960) - add C implementation for `stats/base/ndarray/dminsorted` [(#14537)](https://github.com/stdlib-js/stdlib/pull/14537)
+-   [`d78dd2c`](https://github.com/stdlib-js/stdlib/commit/d78dd2c3ff8c520059a9e9d59994127734b1b6f0) - add C implementation for `stats/base/ndarray/smaxabssorted` [(#15267)](https://github.com/stdlib-js/stdlib/pull/15267)
 -   [`368e34d`](https://github.com/stdlib-js/stdlib/commit/368e34d6cf0929c3d5060b98c66d0bcf130b0574) - add C implementation for `stats/base/ndarray/dnanvariance` [(#14615)](https://github.com/stdlib-js/stdlib/pull/14615)
 -   [`191a110`](https://github.com/stdlib-js/stdlib/commit/191a110ad8c6808e0eb06f06b7772333a5c43de3) - add C implementation for `stats/base/ndarray/dnanmeanpw` [(#14177)](https://github.com/stdlib-js/stdlib/pull/14177)
 -   [`6eb47fe`](https://github.com/stdlib-js/stdlib/commit/6eb47fed797c46e1be99c1ec0860c809b35c5519) - add C implementation for `stats/base/ndarray/svariancech` [(#15008)](https://github.com/stdlib-js/stdlib/pull/15008)
@@ -179,6 +202,7 @@
 
 ### Bug Fixes
 
+-   [`ebec084`](https://github.com/stdlib-js/stdlib/commit/ebec0844648d51499375251f2da71a7016528245) - clamp only the upper bound and clean-up [(#16108)](https://github.com/stdlib-js/stdlib/pull/16108)
 -   [`748a9c8`](https://github.com/stdlib-js/stdlib/commit/748a9c8ba229d8396a549febba5919fb2c920e34) - avoid overflow/underflow in C implementation of `truncated-normal/pdf` [(#15576)](https://github.com/stdlib-js/stdlib/pull/15576)
 -   [`810e5f5`](https://github.com/stdlib-js/stdlib/commit/810e5f59051741b68f46e640f7db56103283f067) - avoid integer overflow [(#14972)](https://github.com/stdlib-js/stdlib/pull/14972)
 -   [`493166d`](https://github.com/stdlib-js/stdlib/commit/493166d37b791f844029c6b72780366ef8e62259) - perform support checks before integer narrowing [(#14933)](https://github.com/stdlib-js/stdlib/pull/14933)
@@ -220,9 +244,9 @@
 
 ### Closed Issues
 
-A total of 32 issues were closed in this release:
+A total of 43 issues were closed in this release:
 
-[#209](https://github.com/stdlib-js/stdlib/issues/209), [#3386](https://github.com/stdlib-js/stdlib/issues/3386), [#3426](https://github.com/stdlib-js/stdlib/issues/3426), [#3465](https://github.com/stdlib-js/stdlib/issues/3465), [#3468](https://github.com/stdlib-js/stdlib/issues/3468), [#3474](https://github.com/stdlib-js/stdlib/issues/3474), [#3503](https://github.com/stdlib-js/stdlib/issues/3503), [#3568](https://github.com/stdlib-js/stdlib/issues/3568), [#3571](https://github.com/stdlib-js/stdlib/issues/3571), [#3575](https://github.com/stdlib-js/stdlib/issues/3575), [#3612](https://github.com/stdlib-js/stdlib/issues/3612), [#3659](https://github.com/stdlib-js/stdlib/issues/3659), [#3660](https://github.com/stdlib-js/stdlib/issues/3660), [#3665](https://github.com/stdlib-js/stdlib/issues/3665), [#3677](https://github.com/stdlib-js/stdlib/issues/3677), [#3747](https://github.com/stdlib-js/stdlib/issues/3747), [#3756](https://github.com/stdlib-js/stdlib/issues/3756), [#3786](https://github.com/stdlib-js/stdlib/issues/3786), [#3793](https://github.com/stdlib-js/stdlib/issues/3793), [#3861](https://github.com/stdlib-js/stdlib/issues/3861), [#3882](https://github.com/stdlib-js/stdlib/issues/3882), [#3883](https://github.com/stdlib-js/stdlib/issues/3883), [#3887](https://github.com/stdlib-js/stdlib/issues/3887), [#10018](https://github.com/stdlib-js/stdlib/issues/10018), [#10662](https://github.com/stdlib-js/stdlib/issues/10662), [#10849](https://github.com/stdlib-js/stdlib/issues/10849), [#10850](https://github.com/stdlib-js/stdlib/issues/10850), [#10851](https://github.com/stdlib-js/stdlib/issues/10851), [#10978](https://github.com/stdlib-js/stdlib/issues/10978), [#10979](https://github.com/stdlib-js/stdlib/issues/10979), [#11289](https://github.com/stdlib-js/stdlib/issues/11289), [#14863](https://github.com/stdlib-js/stdlib/issues/14863)
+[#209](https://github.com/stdlib-js/stdlib/issues/209), [#3386](https://github.com/stdlib-js/stdlib/issues/3386), [#3426](https://github.com/stdlib-js/stdlib/issues/3426), [#3437](https://github.com/stdlib-js/stdlib/issues/3437), [#3439](https://github.com/stdlib-js/stdlib/issues/3439), [#3465](https://github.com/stdlib-js/stdlib/issues/3465), [#3468](https://github.com/stdlib-js/stdlib/issues/3468), [#3474](https://github.com/stdlib-js/stdlib/issues/3474), [#3503](https://github.com/stdlib-js/stdlib/issues/3503), [#3568](https://github.com/stdlib-js/stdlib/issues/3568), [#3571](https://github.com/stdlib-js/stdlib/issues/3571), [#3575](https://github.com/stdlib-js/stdlib/issues/3575), [#3594](https://github.com/stdlib-js/stdlib/issues/3594), [#3612](https://github.com/stdlib-js/stdlib/issues/3612), [#3659](https://github.com/stdlib-js/stdlib/issues/3659), [#3660](https://github.com/stdlib-js/stdlib/issues/3660), [#3665](https://github.com/stdlib-js/stdlib/issues/3665), [#3677](https://github.com/stdlib-js/stdlib/issues/3677), [#3747](https://github.com/stdlib-js/stdlib/issues/3747), [#3756](https://github.com/stdlib-js/stdlib/issues/3756), [#3760](https://github.com/stdlib-js/stdlib/issues/3760), [#3766](https://github.com/stdlib-js/stdlib/issues/3766), [#3767](https://github.com/stdlib-js/stdlib/issues/3767), [#3786](https://github.com/stdlib-js/stdlib/issues/3786), [#3793](https://github.com/stdlib-js/stdlib/issues/3793), [#3794](https://github.com/stdlib-js/stdlib/issues/3794), [#3861](https://github.com/stdlib-js/stdlib/issues/3861), [#3869](https://github.com/stdlib-js/stdlib/issues/3869), [#3872](https://github.com/stdlib-js/stdlib/issues/3872), [#3882](https://github.com/stdlib-js/stdlib/issues/3882), [#3883](https://github.com/stdlib-js/stdlib/issues/3883), [#3887](https://github.com/stdlib-js/stdlib/issues/3887), [#5230](https://github.com/stdlib-js/stdlib/issues/5230), [#10018](https://github.com/stdlib-js/stdlib/issues/10018), [#10662](https://github.com/stdlib-js/stdlib/issues/10662), [#10849](https://github.com/stdlib-js/stdlib/issues/10849), [#10850](https://github.com/stdlib-js/stdlib/issues/10850), [#10851](https://github.com/stdlib-js/stdlib/issues/10851), [#10978](https://github.com/stdlib-js/stdlib/issues/10978), [#10979](https://github.com/stdlib-js/stdlib/issues/10979), [#11289](https://github.com/stdlib-js/stdlib/issues/11289), [#14863](https://github.com/stdlib-js/stdlib/issues/14863), [#16585](https://github.com/stdlib-js/stdlib/issues/16585)
 
 </section>
 
@@ -234,6 +258,144 @@ A total of 32 issues were closed in this release:
 
 <details>
 
+-   [`c429225`](https://github.com/stdlib-js/stdlib/commit/c429225cd3b8b6a772992a24659d47702566f688) - **refactor:** use `constants/float64/nan` in `stats/base/dists/rayleigh/mode` [(#16623)](https://github.com/stdlib-js/stdlib/pull/16623) _(by Karan Gupta)_
+-   [`44c4f25`](https://github.com/stdlib-js/stdlib/commit/44c4f255aef7e272827a76535fe97a80b466c878) - **chore:** fix EditorConfig lint errors [(#16587)](https://github.com/stdlib-js/stdlib/pull/16587) _(by Hayabusa)_
+-   [`04f716f`](https://github.com/stdlib-js/stdlib/commit/04f716f5b8069689d2a64c94040e1ac37167cf3f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/rayleigh/median` [(#16619)](https://github.com/stdlib-js/stdlib/pull/16619) _(by Karan Gupta)_
+-   [`1be9af7`](https://github.com/stdlib-js/stdlib/commit/1be9af769b3d08af1bc33cb10708382b7e338155) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/mean` [(#16601)](https://github.com/stdlib-js/stdlib/pull/16601) _(by Sharman1661)_
+-   [`702d988`](https://github.com/stdlib-js/stdlib/commit/702d988946aa641f6e2ab9c00ce979901e119eab) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/mode` [(#16606)](https://github.com/stdlib-js/stdlib/pull/16606) _(by Sharman1661)_
+-   [`78b35ec`](https://github.com/stdlib-js/stdlib/commit/78b35ec7001041bac96f249a7f713c7deec18b3b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/rayleigh/mean` [(#16607)](https://github.com/stdlib-js/stdlib/pull/16607) _(by Karan Gupta)_
+-   [`635af9a`](https://github.com/stdlib-js/stdlib/commit/635af9a74bb9aa9e7f8ed4b6036b79053d118c72) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/mean` [(#16610)](https://github.com/stdlib-js/stdlib/pull/16610) _(by Razeen Shaheed)_
+-   [`5d547bb`](https://github.com/stdlib-js/stdlib/commit/5d547bbc471728852704eb305f04054996afd105) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/logpdf` [(#16579)](https://github.com/stdlib-js/stdlib/pull/16579) _(by Subham Mahapatra)_
+-   [`79e480d`](https://github.com/stdlib-js/stdlib/commit/79e480d5b5631cbeef10e0c25bd91b3c7327b918) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/cdf` [(#16578)](https://github.com/stdlib-js/stdlib/pull/16578) _(by Subham Mahapatra)_
+-   [`682c7e5`](https://github.com/stdlib-js/stdlib/commit/682c7e528c644bfc91448f452ad0e73f70173308) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/pdf` [(#16581)](https://github.com/stdlib-js/stdlib/pull/16581) _(by Subham Mahapatra)_
+-   [`3cac5ee`](https://github.com/stdlib-js/stdlib/commit/3cac5eea45980dce837240aee04b57a5e1abcc48) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/mgf` [(#16580)](https://github.com/stdlib-js/stdlib/pull/16580) _(by Subham Mahapatra)_
+-   [`28286c3`](https://github.com/stdlib-js/stdlib/commit/28286c39ab607a8e823383cb732d4c72fd55e398) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/kurtosis` [(#16566)](https://github.com/stdlib-js/stdlib/pull/16566) _(by Subham Mahapatra)_
+-   [`7ea6bb1`](https://github.com/stdlib-js/stdlib/commit/7ea6bb1e255c96b10a8dda1e751337307c049896) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/skewness` [(#16567)](https://github.com/stdlib-js/stdlib/pull/16567) _(by Subham Mahapatra)_
+-   [`648ec0f`](https://github.com/stdlib-js/stdlib/commit/648ec0ffd38c2dd003f58355f328f9a189cf6646) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/stdev` [(#16558)](https://github.com/stdlib-js/stdlib/pull/16558) _(by Subham Mahapatra)_
+-   [`cac09de`](https://github.com/stdlib-js/stdlib/commit/cac09de38bff03d6f7249b1effda889bbcb172a8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/variance` [(#16559)](https://github.com/stdlib-js/stdlib/pull/16559) _(by Subham Mahapatra)_
+-   [`0ed7f0b`](https://github.com/stdlib-js/stdlib/commit/0ed7f0b340be8f892ea8b50cfc1fa4ede1349eab) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/entropy` [(#16560)](https://github.com/stdlib-js/stdlib/pull/16560) _(by Subham Mahapatra)_
+-   [`4ff1612`](https://github.com/stdlib-js/stdlib/commit/4ff16126926ce482b471012528ec526d39cdd1d2) - **build:** upgrade Boost & compile C++ test fixture runners w C++14 [(#16545)](https://github.com/stdlib-js/stdlib/pull/16545) _(by Mara Averick)_
+-   [`dd9b3f6`](https://github.com/stdlib-js/stdlib/commit/dd9b3f64b40ad91eea64a291f4f9e35b0b7e581b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/mode` [(#16537)](https://github.com/stdlib-js/stdlib/pull/16537) _(by Subham Mahapatra)_
+-   [`9d1cf8d`](https://github.com/stdlib-js/stdlib/commit/9d1cf8d95d333b65408892a225ead7682c37f8af) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/median` [(#16536)](https://github.com/stdlib-js/stdlib/pull/16536) _(by Subham Mahapatra)_
+-   [`cebfeb1`](https://github.com/stdlib-js/stdlib/commit/cebfeb198fc6f0899f56769f2a94aad3b4d04115) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/mean` [(#16535)](https://github.com/stdlib-js/stdlib/pull/16535) _(by Subham Mahapatra)_
+-   [`09f03dd`](https://github.com/stdlib-js/stdlib/commit/09f03dd17ff939ee738b0cf1f08bdd7b07a3ea0b) - **docs:** fix typo [(#16524)](https://github.com/stdlib-js/stdlib/pull/16524) _(by ItsAbir005)_
+-   [`8f624de`](https://github.com/stdlib-js/stdlib/commit/8f624de7eaf721da6bdb42adc299c4876a856c0f) - **style:** add missing whitespace [(#16522)](https://github.com/stdlib-js/stdlib/pull/16522) _(by Philipp Burckhardt)_
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
+-   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
+-   [`b7ad899`](https://github.com/stdlib-js/stdlib/commit/b7ad8998c9f914b92976cf5c4cdc860572bd87dd) - **chore:** clean-up [(#16437)](https://github.com/stdlib-js/stdlib/pull/16437) _(by Philipp Burckhardt)_
+-   [`dcf6e6a`](https://github.com/stdlib-js/stdlib/commit/dcf6e6adf19e93db2d6e8931f9b511442f90286b) - **feat:** add C implementation for stats/base/dists/kumaraswamy/pdf _(by Philipp Burckhardt)_
+-   [`d213b8d`](https://github.com/stdlib-js/stdlib/commit/d213b8d5ab11a1294b622cae091b90278feb1c87) - **docs:** add missing blank line [(#16399)](https://github.com/stdlib-js/stdlib/pull/16399) _(by harsh-thakkar7)_
+-   [`3d0f691`](https://github.com/stdlib-js/stdlib/commit/3d0f691c9cf07ed7bffa4f8c6ba663f55908d2ae) - **refactor:** use `constants/float64/nan` in `stats/base/dists/levy/stdev` [(#16383)](https://github.com/stdlib-js/stdlib/pull/16383) _(by Hardik Gupta)_
+-   [`729ec95`](https://github.com/stdlib-js/stdlib/commit/729ec95c344790e6282a38b84ae6c7cb846dde9d) - **refactor:** use `constants/float64/nan` in `stats/base/dists/levy/mode` [(#16381)](https://github.com/stdlib-js/stdlib/pull/16381) _(by Hardik Gupta)_
+-   [`eb0d4e0`](https://github.com/stdlib-js/stdlib/commit/eb0d4e00e50bd26c88ff3562ff90438ceba5112f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/levy/median` [(#16372)](https://github.com/stdlib-js/stdlib/pull/16372) _(by Hardik Gupta)_
+-   [`922ca1e`](https://github.com/stdlib-js/stdlib/commit/922ca1e560c9b3eee5e25fc80e24ea275ee51da6) - **docs:** update descriptions [(#16376)](https://github.com/stdlib-js/stdlib/pull/16376) _(by stdlib-bot)_
+-   [`50e0691`](https://github.com/stdlib-js/stdlib/commit/50e0691613d8a044b075b89bf6f1a0e6ac2e2851) - **refactor:** use `constants/float64/nan` in `stats/base/dists/levy/mean` [(#16367)](https://github.com/stdlib-js/stdlib/pull/16367) _(by Hardik Gupta)_
+-   [`a2e9b09`](https://github.com/stdlib-js/stdlib/commit/a2e9b09238a649840b82ee49b4503567a4303ceb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/beta/mean` [(#16357)](https://github.com/stdlib-js/stdlib/pull/16357) _(by RONAK CHAKRAWATI)_
+-   [`eef749f`](https://github.com/stdlib-js/stdlib/commit/eef749f052ecc232d3a8fc80d2b994ef00c951d1) - **docs:** update description [(#16342)](https://github.com/stdlib-js/stdlib/pull/16342) _(by stdlib-bot)_
+-   [`d808dba`](https://github.com/stdlib-js/stdlib/commit/d808dba488c69f9eada1f377780a5da1cf889159) - **docs:** update description [(#16343)](https://github.com/stdlib-js/stdlib/pull/16343) _(by stdlib-bot)_
+-   [`ad8f864`](https://github.com/stdlib-js/stdlib/commit/ad8f864672ca42594a6d382b0c23e4d9f77e6c52) - **docs:** update descriptions [(#16336)](https://github.com/stdlib-js/stdlib/pull/16336) _(by Philipp Burckhardt)_
+-   [`f24ac29`](https://github.com/stdlib-js/stdlib/commit/f24ac296bb5455bb6d4df9428cc6d513c60be940) - **feat:** add C implementation for `stats/base/dists/t/cdf` [(#14693)](https://github.com/stdlib-js/stdlib/pull/14693) _(by Philipp Burckhardt, Karan Anand)_
+-   [`6219b20`](https://github.com/stdlib-js/stdlib/commit/6219b202e7b928a092d866c2f048ed189f5011ac) - **test:** migrate `stats/base/dists/gamma/logcdf` to ULP-based assertions [(#16305)](https://github.com/stdlib-js/stdlib/pull/16305) _(by Athan Reines)_
+-   [`dff5bb8`](https://github.com/stdlib-js/stdlib/commit/dff5bb81ff7f0aed92b89cba178e6f8a85611e52) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`bbd0c01`](https://github.com/stdlib-js/stdlib/commit/bbd0c013504b1d288625f26b31e87b4690610d6a) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`10bc5c8`](https://github.com/stdlib-js/stdlib/commit/10bc5c804bfd0831d3891eda029950b1f2d17453) - **test:** migrate `stats/base/dists/triangular/pdf` to ULP-based assertions [(#16279)](https://github.com/stdlib-js/stdlib/pull/16279) _(by Athan Reines)_
+-   [`02a2c18`](https://github.com/stdlib-js/stdlib/commit/02a2c18140c91c23adaea88d9d2d89f6b884babd) - **test:** migrate `stats/base/dists/lognormal/logpdf` to ULP-based assertions [(#16248)](https://github.com/stdlib-js/stdlib/pull/16248) _(by Athan Reines)_
+-   [`7d32827`](https://github.com/stdlib-js/stdlib/commit/7d32827ffec50aa3b689db5f5b3a52b9d383af2c) - **test:** migrate `stats/base/dists/frechet/cdf` to ULP-based assertions [(#16242)](https://github.com/stdlib-js/stdlib/pull/16242) _(by Athan Reines)_
+-   [`f1c2b9b`](https://github.com/stdlib-js/stdlib/commit/f1c2b9bb60663a6c8378d7c41aa3274af0410aec) - **docs:** fix equation [(#16232)](https://github.com/stdlib-js/stdlib/pull/16232) _(by Prashant Kumar Yadav)_
+-   [`d2b4777`](https://github.com/stdlib-js/stdlib/commit/d2b4777be5485be8aac215a3ded0dc5ece0699ed) - **test:** migrate `stats/base/dists/rayleigh/logpdf` to ULP-based assertions [(#16294)](https://github.com/stdlib-js/stdlib/pull/16294) _(by Philipp Burckhardt)_
+-   [`9530cda`](https://github.com/stdlib-js/stdlib/commit/9530cdad917c5c7313bc2ea93bc841f401b31fd9) - **chore:** update keywords [(#14760)](https://github.com/stdlib-js/stdlib/pull/14760) _(by Philipp Burckhardt)_
+-   [`4db5707`](https://github.com/stdlib-js/stdlib/commit/4db570721f19855daa490fb5ffc85d421bc76dda) - **test:** migrate `stats/base/snanstdevch` to ULP-based assertions [(#16125)](https://github.com/stdlib-js/stdlib/pull/16125) _(by Athan Reines)_
+-   [`ebec084`](https://github.com/stdlib-js/stdlib/commit/ebec0844648d51499375251f2da71a7016528245) - **fix:** clamp only the upper bound and clean-up [(#16108)](https://github.com/stdlib-js/stdlib/pull/16108) _(by Philipp Burckhardt)_
+-   [`622f433`](https://github.com/stdlib-js/stdlib/commit/622f43311919d8e8a81396d8183bebcb441eafca) - **test:** migrate `stats/base/dists/erlang/pdf` to ULP-based assertions [(#16092)](https://github.com/stdlib-js/stdlib/pull/16092) _(by Philipp Burckhardt, Athan Reines)_
+-   [`ff5c948`](https://github.com/stdlib-js/stdlib/commit/ff5c9483ad90abf8b6dea08b49aef1f1e3b9c494) - **test:** migrate `stats/base/dists/lognormal/kurtosis` to ULP-based assertions (#16106) [(#16106)](https://github.com/stdlib-js/stdlib/pull/16106) _(by Philipp Burckhardt, Athan Reines)_
+-   [`39d1052`](https://github.com/stdlib-js/stdlib/commit/39d1052bee15c88022006fbb4bf09e51f66516f4) - **test:** migrate `stats/base/dists/geometric/median` to ULP-based assertions [(#16085)](https://github.com/stdlib-js/stdlib/pull/16085) _(by Athan Reines)_
+-   [`8f62240`](https://github.com/stdlib-js/stdlib/commit/8f622403b8f6ff3781a17dc7ceb077e341e91aa3) - **docs:** clean-up [(#16084)](https://github.com/stdlib-js/stdlib/pull/16084) _(by Philipp Burckhardt)_
+-   [`287a20d`](https://github.com/stdlib-js/stdlib/commit/287a20dac0acf4c3238f412e56fa3a9f315e7359) - **docs:** fix descriptions [(#15863)](https://github.com/stdlib-js/stdlib/pull/15863) _(by JoyBoy, Athan Reines)_
+-   [`e2a77ec`](https://github.com/stdlib-js/stdlib/commit/e2a77ec64c3b817185334570f41dfc68a5a75a50) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`49bccbc`](https://github.com/stdlib-js/stdlib/commit/49bccbc505250dc86033c560f965a6e2c8b874f5) - **test:** migrate `stats/base/dists/geometric/quantile` to ULP-based assertions [(#16078)](https://github.com/stdlib-js/stdlib/pull/16078) _(by Athan Reines)_
+-   [`51a4592`](https://github.com/stdlib-js/stdlib/commit/51a4592d4c1af4490fed804bff591bce973cf0a4) - **docs:** fix parameter descriptions [(#16083)](https://github.com/stdlib-js/stdlib/pull/16083) _(by Philipp Burckhardt)_
+-   [`b44ccd7`](https://github.com/stdlib-js/stdlib/commit/b44ccd7ba2859c64f3cced1bab1bf9d4a370da90) - **test:** fix typos in descriptions [(#15912)](https://github.com/stdlib-js/stdlib/pull/15912) _(by Philipp Burckhardt)_
+-   [`8f417a2`](https://github.com/stdlib-js/stdlib/commit/8f417a28b2bd49c5630170cfe0e672f2b969fd62) - **test:** migrate `stats/base/dists/chi/skewness` to ULP-based assertions [(#15828)](https://github.com/stdlib-js/stdlib/pull/15828) _(by Athan Reines)_
+-   [`72cf0ed`](https://github.com/stdlib-js/stdlib/commit/72cf0edb51bfc20fe9b644fb64de03242f01966d) - **docs:** fix incorrect return annotations [(#15830)](https://github.com/stdlib-js/stdlib/pull/15830) _(by anee3)_
+-   [`159f303`](https://github.com/stdlib-js/stdlib/commit/159f303296f4735557102a6e9cf7c16d46b81c2c) - **test:** migrate `stats/base/dists/beta/pdf` to ULP-based assertions [(#15848)](https://github.com/stdlib-js/stdlib/pull/15848) _(by Athan Reines)_
+-   [`60842ae`](https://github.com/stdlib-js/stdlib/commit/60842aebb0278c65f51d71435ed72b7cc14d6889) - **test:** migrate `stats/base/dists/gamma/variance` to ULP-based assertions [(#15877)](https://github.com/stdlib-js/stdlib/pull/15877) _(by Athan Reines)_
+-   [`055562b`](https://github.com/stdlib-js/stdlib/commit/055562b5fb477ff9a3349a4f9d4db95c662d15d6) - **test:** migrate `stats/base/dists/discrete-uniform/logpmf` to ULP-based assertions [(#15883)](https://github.com/stdlib-js/stdlib/pull/15883) _(by Athan Reines)_
+-   [`b9f139e`](https://github.com/stdlib-js/stdlib/commit/b9f139e034cd25ecfd5e4203e082df7280ceaba3) - **test:** migrate `stats/base/dists/chi/kurtosis` to ULP-based assertions [(#15895)](https://github.com/stdlib-js/stdlib/pull/15895) _(by Philipp Burckhardt)_
+-   [`4fe3c4a`](https://github.com/stdlib-js/stdlib/commit/4fe3c4a9258e5c9f22d1879690f3147e46439e89) - **test:** migrate `stats/base/dists/signrank/pdf` to ULP-based assertions [(#15899)](https://github.com/stdlib-js/stdlib/pull/15899) _(by Athan Reines)_
+-   [`f6d1d43`](https://github.com/stdlib-js/stdlib/commit/f6d1d439a1dd948313f43e8428a30e6ff5565975) - **test:** migrate `stats/base/dists/weibull/logpdf` to ULP-based assertions [(#15906)](https://github.com/stdlib-js/stdlib/pull/15906) _(by Philipp Burckhardt)_
+-   [`4148aea`](https://github.com/stdlib-js/stdlib/commit/4148aead340fda93803850da67115d2b25d3debb) - **test:** migrate `stats/base/dists/geometric/mgf` to ULP-based assertions [(#15911)](https://github.com/stdlib-js/stdlib/pull/15911) _(by Athan Reines)_
+-   [`7200560`](https://github.com/stdlib-js/stdlib/commit/72005604371984284d267d69d01e5a48af420655) - **test:** migrate `stats/base/dists/geometric/kurtosis` to ULP-based assertions [(#15915)](https://github.com/stdlib-js/stdlib/pull/15915) _(by Athan Reines)_
+-   [`93a0c8c`](https://github.com/stdlib-js/stdlib/commit/93a0c8ced514d21580824781156cf345cf6305b2) - **test:** migrate `stats/base/dists/gamma/entropy` to ULP-based assertions [(#15918)](https://github.com/stdlib-js/stdlib/pull/15918) _(by Athan Reines)_
+-   [`d06f1b1`](https://github.com/stdlib-js/stdlib/commit/d06f1b1697876b9ce61a64b771c59a8258ffac4e) - **docs:** fix parameter names [(#15928)](https://github.com/stdlib-js/stdlib/pull/15928) _(by Philipp Burckhardt)_
+-   [`878a16e`](https://github.com/stdlib-js/stdlib/commit/878a16e4e0726ece9f2edb62d45babc90910e040) - **test:** migrate `stats/base/dists/exponential/kurtosis` to ULP-based assertions [(#15952)](https://github.com/stdlib-js/stdlib/pull/15952) _(by Philipp Burckhardt)_
+-   [`9222a42`](https://github.com/stdlib-js/stdlib/commit/9222a42e1a799237379573c2a3a604159a56abe4) - **test:** migrate `stats/base/dists/negative-binomial/variance` to ULP-based assertions [(#15954)](https://github.com/stdlib-js/stdlib/pull/15954) _(by Athan Reines)_
+-   [`2861fe4`](https://github.com/stdlib-js/stdlib/commit/2861fe430548bb441cce624fcfe35a66059c5fba) - **chore:** clean-up [(#16062)](https://github.com/stdlib-js/stdlib/pull/16062) _(by Philipp Burckhardt)_
+-   [`05da8d1`](https://github.com/stdlib-js/stdlib/commit/05da8d1cb59a2e611f0e4467667f4ce23130d223) - **test:** migrate `stats/base/dists/discrete-uniform/quantile` to ULP-based assertions [(#15926)](https://github.com/stdlib-js/stdlib/pull/15926) _(by Athan Reines)_
+-   [`3bf4053`](https://github.com/stdlib-js/stdlib/commit/3bf4053fd387bb982d401e2a3db9f61e9586a6ca) - **docs:** update example [(#15932)](https://github.com/stdlib-js/stdlib/pull/15932) _(by stdlib-bot)_
+-   [`45b89dc`](https://github.com/stdlib-js/stdlib/commit/45b89dc4b9809816d96cf3176013776cc3575641) - **test:** migrate `stats/base/dists/gumbel/logcdf` to ULP-based assertions [(#15935)](https://github.com/stdlib-js/stdlib/pull/15935) _(by Athan Reines)_
+-   [`a7915b9`](https://github.com/stdlib-js/stdlib/commit/a7915b990d5089df8dc941e80ab0614df4e539fa) - **test:** migrate `stats/base/dists/chisquare/entropy` to ULP-based assertions [(#15936)](https://github.com/stdlib-js/stdlib/pull/15936) _(by Philipp Burckhardt)_
+-   [`708f3e4`](https://github.com/stdlib-js/stdlib/commit/708f3e41bfe3c45a171f6cc0d436438e51cdd383) - **test:** migrate `stats/base/dists/cauchy/quantile` to ULP-based assertions [(#15943)](https://github.com/stdlib-js/stdlib/pull/15943) _(by Athan Reines)_
+-   [`63a4212`](https://github.com/stdlib-js/stdlib/commit/63a4212cfaf1c10b6013a05cf3fa1488e1f97606) - **test:** migrate `stats/base/dists/gamma/mgf` to ULP-based assertions [(#15950)](https://github.com/stdlib-js/stdlib/pull/15950) _(by Athan Reines)_
+-   [`d8e2378`](https://github.com/stdlib-js/stdlib/commit/d8e2378393a8082aa3baf4fa18ebe67e83a43977) - **test:** migrate `stats/base/dists/lognormal/logcdf` to ULP-based assertions [(#15965)](https://github.com/stdlib-js/stdlib/pull/15965) _(by Philipp Burckhardt, Athan Reines)_
+-   [`aeda4fa`](https://github.com/stdlib-js/stdlib/commit/aeda4fabdcb6a4407ba3aec7daff29f353f38a7a) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9887634`](https://github.com/stdlib-js/stdlib/commit/9887634382842e16d59663d59739c516e3a446cf) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`93ff629`](https://github.com/stdlib-js/stdlib/commit/93ff6292ffe553b71e3693be2353ff7e5096898c) - **test:** migrate `stats/base/dists/rayleigh/median` to ULP-based assertions [(#15971)](https://github.com/stdlib-js/stdlib/pull/15971) _(by Athan Reines)_
+-   [`8484af7`](https://github.com/stdlib-js/stdlib/commit/8484af71004df2ecfb138ac5fa793419e1af75be) - **docs:** add missing section separator [(#15980)](https://github.com/stdlib-js/stdlib/pull/15980) _(by Philipp Burckhardt)_
+-   [`d89a454`](https://github.com/stdlib-js/stdlib/commit/d89a454dc53059fc2e6138e553bcd00f86ddb8cf) - **test:** migrate `stats/base/snanstdevyc` to ULP-based assertions [(#15981)](https://github.com/stdlib-js/stdlib/pull/15981) _(by Athan Reines)_
+-   [`6329863`](https://github.com/stdlib-js/stdlib/commit/63298635a23d39cb73caaffb17c102ccd446b894) - **test:** migrate `stats/base/dists/exponential/skewness` to ULP-based assertions [(#15991)](https://github.com/stdlib-js/stdlib/pull/15991) _(by Philipp Burckhardt)_
+-   [`ea3ed5a`](https://github.com/stdlib-js/stdlib/commit/ea3ed5a42da2c7489afa83f2b14fcc0e14ca3c72) - **test:** migrate `stats/base/dists/logistic/median` to ULP-based assertions [(#15999)](https://github.com/stdlib-js/stdlib/pull/15999) _(by Athan Reines)_
+-   [`343ead9`](https://github.com/stdlib-js/stdlib/commit/343ead96836e3b069ce48b9d749ce4881174dd2d) - **test:** migrate `stats/base/dists/invgamma/quantile` to ULP-based assertions [(#16004)](https://github.com/stdlib-js/stdlib/pull/16004) _(by Athan Reines)_
+-   [`c5d712e`](https://github.com/stdlib-js/stdlib/commit/c5d712e690c49a3e72c31efa3b35f28f6929483c) - **test:** migrate `stats/base/dists/triangular/logpdf` to ULP-based assertions [(#16007)](https://github.com/stdlib-js/stdlib/pull/16007) _(by Athan Reines)_
+-   [`4cdef2a`](https://github.com/stdlib-js/stdlib/commit/4cdef2a60c3c1d48af7679535bfbdbbdb2af473a) - **test:** migrate `stats/base/dists/discrete-uniform/pmf` to ULP-based assertions [(#16047)](https://github.com/stdlib-js/stdlib/pull/16047) _(by Athan Reines)_
+-   [`8c87ef1`](https://github.com/stdlib-js/stdlib/commit/8c87ef14112c309a4e73a4719a420a08467cd371) - **test:** migrate `stats/base/dists/t/variance` to ULP-based assertions [(#16020)](https://github.com/stdlib-js/stdlib/pull/16020) _(by Athan Reines)_
+-   [`46654b3`](https://github.com/stdlib-js/stdlib/commit/46654b3ee14a2ded19aef7ac6b8842d0b94fd601) - **test:** migrate `stats/base/dists/bernoulli/quantile` to ULP-based assertions [(#16034)](https://github.com/stdlib-js/stdlib/pull/16034) _(by Athan Reines)_
+-   [`5676f37`](https://github.com/stdlib-js/stdlib/commit/5676f37387201cef9bb2b16f15c365fa7cc4b3de) - **test:** migrate `stats/base/dists/kumaraswamy/logpdf` to ULP-based assertions [(#16036)](https://github.com/stdlib-js/stdlib/pull/16036) _(by Athan Reines)_
+-   [`bec39c0`](https://github.com/stdlib-js/stdlib/commit/bec39c0877559794a971bb1c64d62cbddf1280d1) - **test:** update description _(by Athan Reines)_
+-   [`16cbdd1`](https://github.com/stdlib-js/stdlib/commit/16cbdd1b583a02b71073d54b0be447865ab3d92e) - **feat:** add C implementation for `stats/base/dists/f/cdf` [(#14692)](https://github.com/stdlib-js/stdlib/pull/14692) _(by Philipp Burckhardt, Karan Anand)_
+-   [`c36cc64`](https://github.com/stdlib-js/stdlib/commit/c36cc641cd521406e2ad821691962693267a2d78) - **feat:** add C implementation for `stats/base/dists/betaprime/logcdf` [(#14676)](https://github.com/stdlib-js/stdlib/pull/14676) _(by Philipp Burckhardt, Karan Anand)_
+-   [`b36d46a`](https://github.com/stdlib-js/stdlib/commit/b36d46acd2de78ad455c8691056d9a02c9f949a1) - **feat:** add C implementation for `stats/base/dists/t/logcdf` [(#14694)](https://github.com/stdlib-js/stdlib/pull/14694) _(by Philipp Burckhardt, Karan Anand)_
+-   [`e2dd9ec`](https://github.com/stdlib-js/stdlib/commit/e2dd9ec9ae82431ef4d3e9e355e2e5ac4fd91687) - **feat:** add C implementation for `stats/base/dists/poisson/quantile` [(#14731)](https://github.com/stdlib-js/stdlib/pull/14731) _(by Philipp Burckhardt, Karan Anand)_
+-   [`5fc7eb7`](https://github.com/stdlib-js/stdlib/commit/5fc7eb73c70d2d792732b1de36699fb754b41b6c) - **feat:** add C implementation for `stats/base/dists/negative-binomial/quantile` [(#14730)](https://github.com/stdlib-js/stdlib/pull/14730) _(by Philipp Burckhardt, Karan Anand)_
+-   [`27712bc`](https://github.com/stdlib-js/stdlib/commit/27712bc66f4cf30f6f378b83e40a0b2c771caeee) - **feat:** add C implementation for `stats/base/dists/negative-binomial/pmf` [(#14738)](https://github.com/stdlib-js/stdlib/pull/14738) _(by Philipp Burckhardt, Karan Anand)_
+-   [`25b78b3`](https://github.com/stdlib-js/stdlib/commit/25b78b3fe465eceaee9a237e2c4839a4cf23de78) - **feat:** add C implementation for `stats/base/dists/betaprime/cdf` [(#14675)](https://github.com/stdlib-js/stdlib/pull/14675) _(by Philipp Burckhardt, Karan Anand)_
+-   [`dda96ac`](https://github.com/stdlib-js/stdlib/commit/dda96accb0f858538befc379ae0820da3b9af4b2) - **feat:** add C implementation for `stats/base/dists/erlang/quantile` [(#14661)](https://github.com/stdlib-js/stdlib/pull/14661) _(by Philipp Burckhardt, Karan Anand)_
+-   [`53bcb81`](https://github.com/stdlib-js/stdlib/commit/53bcb8178d63c62ee80f1943c985e4680918dbb0) - **feat:** add C implementation for `stats/base/dists/chi/quantile` [(#14660)](https://github.com/stdlib-js/stdlib/pull/14660) _(by Philipp Burckhardt, Karan Anand)_
+-   [`6f96b57`](https://github.com/stdlib-js/stdlib/commit/6f96b57e6ce6f2e1ca0ca3b4a8f0fb3a67a58e2a) - **feat:** add C implementation for `stats/base/dists/negative-binomial/cdf` [(#14729)](https://github.com/stdlib-js/stdlib/pull/14729) _(by Philipp Burckhardt, Karan Anand)_
+-   [`44c5b45`](https://github.com/stdlib-js/stdlib/commit/44c5b45f2a0904ab5208e0dd89d8dc718aaa475a) - **feat:** add C implementation for `stats/base/dists/chisquare/median` [(#14659)](https://github.com/stdlib-js/stdlib/pull/14659) _(by Philipp Burckhardt, Karan Anand)_
+-   [`cd8a679`](https://github.com/stdlib-js/stdlib/commit/cd8a679d4c52866b6e973ee7bd14e152ec0d977e) - **feat:** add C implementation for `stats/base/dists/chisquare/quantile` [(#14658)](https://github.com/stdlib-js/stdlib/pull/14658) _(by Philipp Burckhardt, Karan Anand)_
+-   [`9a6a4a1`](https://github.com/stdlib-js/stdlib/commit/9a6a4a1eab8d79aa9aae1aaab3ef34cacff7d525) - **feat:** add C implementation for `stats/base/dists/t/quantile` [(#15411)](https://github.com/stdlib-js/stdlib/pull/15411) _(by Philipp Burckhardt, Karan Anand)_
+-   [`93262c2`](https://github.com/stdlib-js/stdlib/commit/93262c260032936836c2eb5d20470d40e01febdc) - **feat:** add C implementations for beta prime and F distribution quantile [(#15388)](https://github.com/stdlib-js/stdlib/pull/15388) [(#15410)](https://github.com/stdlib-js/stdlib/pull/15410) _(by Philipp Burckhardt, Karan Anand)_
+-   [`4f9e737`](https://github.com/stdlib-js/stdlib/commit/4f9e73706fb735dd6214ab910db97be8e5c0c459) - **feat:** add C implementation for `stats/base/dists/gamma/quantile` [(#14657)](https://github.com/stdlib-js/stdlib/pull/14657) _(by Philipp Burckhardt, Karan Anand)_
+-   [`141692a`](https://github.com/stdlib-js/stdlib/commit/141692ab9d3a2009e0386684707206b5c7c2e2f2) - **feat:** add C implementation for `stats/base/dists/beta/median` [(#15387)](https://github.com/stdlib-js/stdlib/pull/15387) _(by Philipp Burckhardt, Karan Anand)_
+-   [`fc129b4`](https://github.com/stdlib-js/stdlib/commit/fc129b4a89ae438c8b6f5b3bef0bcf5708ce8298) - **feat:** add C implementation for `math/base/special/betaincinv` [(#15384)](https://github.com/stdlib-js/stdlib/pull/15384) _(by Philipp Burckhardt, Karan Anand)_
+-   [`7166567`](https://github.com/stdlib-js/stdlib/commit/7166567f6fcaf5f7922acaf2dbca0225de567ebf) - **test:** migrate `stats/base/dists/exponential/variance` to ULP-based assertions [(#15799)](https://github.com/stdlib-js/stdlib/pull/15799) _(by Philipp Burckhardt, Athan Reines)_
+-   [`5badd4b`](https://github.com/stdlib-js/stdlib/commit/5badd4bfaf697543f86aad8f3aa2838354952086) - **test:** migrate `stats/base/dists/chisquare/quantile` to ULP-based assertions [(#15801)](https://github.com/stdlib-js/stdlib/pull/15801) _(by Athan Reines)_
+-   [`e0572d1`](https://github.com/stdlib-js/stdlib/commit/e0572d1f54b93d5438468bc271734a42aa381dcc) - **test:** adjust tolerances due to upstream changes in kernel-betaincinv _(by Athan Reines)_
+-   [`e9f509b`](https://github.com/stdlib-js/stdlib/commit/e9f509be395472993c0b01f4784e3aa53ba05984) - **test:** migrate `stats/base/dists/planck/variance` to ULP-based assertions [(#15794)](https://github.com/stdlib-js/stdlib/pull/15794) _(by Athan Reines)_
+-   [`272680c`](https://github.com/stdlib-js/stdlib/commit/272680c75e71dfc7e75fc34868e153e28ba80412) - **test:** migrate `stats/base/dists/erlang/quantile` to ULP-based assertions [(#15753)](https://github.com/stdlib-js/stdlib/pull/15753) _(by Athan Reines)_
+-   [`25751e9`](https://github.com/stdlib-js/stdlib/commit/25751e90d2d5afacd8bf75dbcbfac85da5d7b166) - **test:** migrate `stats/base/dists/gumbel/quantile` to ULP-based assertions [(#15761)](https://github.com/stdlib-js/stdlib/pull/15761) _(by Athan Reines)_
+-   [`493f958`](https://github.com/stdlib-js/stdlib/commit/493f958fc9f1c83cf7139602ed3935a76bce4dcb) - **test:** migrate `stats/base/dists/betaprime/logpdf` to ULP-based assertions [(#15736)](https://github.com/stdlib-js/stdlib/pull/15736) _(by Athan Reines)_
+-   [`fadc35f`](https://github.com/stdlib-js/stdlib/commit/fadc35f8deea196b87b23910c4188da05644f393) - **test:** migrate `stats/base/dists/gumbel/logpdf` to ULP-based assertions [(#15727)](https://github.com/stdlib-js/stdlib/pull/15727) _(by Athan Reines)_
+-   [`a094e80`](https://github.com/stdlib-js/stdlib/commit/a094e80978c6260d4e08ded044c891a80367ebdc) - **test:** migrate `stats/base/dists/normal/logcdf` to ULP-based assertions [(#15712)](https://github.com/stdlib-js/stdlib/pull/15712) _(by Athan Reines)_
+-   [`8c499f8`](https://github.com/stdlib-js/stdlib/commit/8c499f8abd50c791ea1785ba50a134d3d13005a1) - **test:** migrate `stats/base/snanstdevwd` to ULP-based assertions [(#15708)](https://github.com/stdlib-js/stdlib/pull/15708) _(by Athan Reines)_
+-   [`7665af9`](https://github.com/stdlib-js/stdlib/commit/7665af97d39b47c3e23a484a3a0cd6582fc908df) - **test:** migrate `stats/base/dists/hypergeometric/cdf` to ULP-based assertions [(#15693)](https://github.com/stdlib-js/stdlib/pull/15693) _(by Athan Reines)_
+-   [`b333125`](https://github.com/stdlib-js/stdlib/commit/b3331252f2341acd8411bfb6a9df5238509d56b5) - **test:** migrate `stats/base/dists/gamma/mean` to ULP-based assertions [(#15683)](https://github.com/stdlib-js/stdlib/pull/15683) _(by Athan Reines)_
+-   [`0c1845c`](https://github.com/stdlib-js/stdlib/commit/0c1845cb7edc3bc95b2fe274c7732e8cba867931) - **test:** migrate `stats/base/dists/planck/mean` to ULP-based assertions [(#15682)](https://github.com/stdlib-js/stdlib/pull/15682) _(by Devansh Patel)_
+-   [`cb621b2`](https://github.com/stdlib-js/stdlib/commit/cb621b27a82a04c6d47ad1810dd915a96cec82f6) - **feat:** add C implementation for `stats/base/ndarray/sminsorted` [(#14358)](https://github.com/stdlib-js/stdlib/pull/14358) _(by Aryan Sharma, Ujjwal Verma)_
+-   [`a8b5b2e`](https://github.com/stdlib-js/stdlib/commit/a8b5b2e64e530482b2d9976a4fe1d0a43f461c5d) - **test:** migrate `stats/base/dists/hypergeometric/kurtosis` to ULP-based assertions [(#15679)](https://github.com/stdlib-js/stdlib/pull/15679) _(by Athan Reines)_
+-   [`e10fdb6`](https://github.com/stdlib-js/stdlib/commit/e10fdb6b0fdd46f591551e020a93abac67f27978) - **test:** migrate `stats/base/dists/beta/logpdf` to ULP-based assertions [(#15656)](https://github.com/stdlib-js/stdlib/pull/15656) _(by Athan Reines)_
+-   [`0e5a7ac`](https://github.com/stdlib-js/stdlib/commit/0e5a7ac47fb187ec9930bb0e19cf90e32a7da0d5) - **docs:** update descriptions [(#15653)](https://github.com/stdlib-js/stdlib/pull/15653) _(by Philipp Burckhardt)_
+-   [`51b97d8`](https://github.com/stdlib-js/stdlib/commit/51b97d8af0e4062a7f264a6978220bf0a225a4c1) - **test:** migrate `stats/base/dists/planck/cdf` to ULP-based assertions [(#15650)](https://github.com/stdlib-js/stdlib/pull/15650) _(by Athan Reines)_
+-   [`acab9e2`](https://github.com/stdlib-js/stdlib/commit/acab9e2276eb872310b4f84a4f0c5ffad0792280) - **test:** migrate `stats/base/dists/pareto-type1/variance` to ULP-based assertions [(#15645)](https://github.com/stdlib-js/stdlib/pull/15645) _(by Devansh Patel)_
+-   [`8ae6d64`](https://github.com/stdlib-js/stdlib/commit/8ae6d6499329a398b5e0362899a18464443ba0c5) - **docs:** update description [(#15641)](https://github.com/stdlib-js/stdlib/pull/15641) _(by stdlib-bot)_
+-   [`caf354b`](https://github.com/stdlib-js/stdlib/commit/caf354b736a25a1c78b3df58acfce235aad10b3b) - **test:** migrate `stats/base/dists/exponential/mgf` to ULP-based testing [(#15622)](https://github.com/stdlib-js/stdlib/pull/15622) _(by Yug Bhatia)_
+-   [`77a8a34`](https://github.com/stdlib-js/stdlib/commit/77a8a34619c64b448153b33f4665039384a4ff32) - **test:** migrate `stats/base/dists/weibull/variance` to ULP-based assertions [(#15634)](https://github.com/stdlib-js/stdlib/pull/15634) _(by Athan Reines)_
+-   [`9b56db6`](https://github.com/stdlib-js/stdlib/commit/9b56db6cc5eebc880890d283831df366913e55ea) - **test:** migrate `stats/base/dists/erlang/mgf` to ULP-based assertions [(#15632)](https://github.com/stdlib-js/stdlib/pull/15632) _(by Philipp Burckhardt, Athan Reines)_
+-   [`5c4b613`](https://github.com/stdlib-js/stdlib/commit/5c4b61336167ea0936140e859f85df7f52278e63) - **docs:** update descriptions and clean-up [(#15625)](https://github.com/stdlib-js/stdlib/pull/15625) _(by Philipp Burckhardt)_
+-   [`a714274`](https://github.com/stdlib-js/stdlib/commit/a714274083b3db45b0bebdf83f25be5ebfcb07a5) - **feat:** add C implementation for `stats/base/ndarray/smediansorted` [(#15270)](https://github.com/stdlib-js/stdlib/pull/15270) _(by Ujjwal Verma, Sachin Pangal)_
+-   [`973326d`](https://github.com/stdlib-js/stdlib/commit/973326deb89a2bdda26e2dc7746310beb8705960) - **feat:** add C implementation for `stats/base/ndarray/dminsorted` [(#14537)](https://github.com/stdlib-js/stdlib/pull/14537) _(by Ujjwal Verma)_
+-   [`d78dd2c`](https://github.com/stdlib-js/stdlib/commit/d78dd2c3ff8c520059a9e9d59994127734b1b6f0) - **feat:** add C implementation for `stats/base/ndarray/smaxabssorted` [(#15267)](https://github.com/stdlib-js/stdlib/pull/15267) _(by Ujjwal Verma, Athan Reines)_
+-   [`f73d703`](https://github.com/stdlib-js/stdlib/commit/f73d7038513f704f8949728b46ff8ba5e92d18e8) - **test:** migrate `stats/base/dists/binomial/variance` to ULP-based assertions [(#15614)](https://github.com/stdlib-js/stdlib/pull/15614) _(by Athan Reines)_
 -   [`7ec1a1c`](https://github.com/stdlib-js/stdlib/commit/7ec1a1c3fdc91badefc327ec996e74bf5b6bf132) - **test:** migrate `stats/base/snanstdevtk` to ULP-based assertions [(#15599)](https://github.com/stdlib-js/stdlib/pull/15599) _(by Philipp Burckhardt)_
 -   [`655c38b`](https://github.com/stdlib-js/stdlib/commit/655c38b2c03def3ad4be68dd0e31fff328bb79b7) - **test:** migrate `stats/base/dists/logistic/mode` to ULP-based assertions [(#15597)](https://github.com/stdlib-js/stdlib/pull/15597) _(by Athan Reines)_
 -   [`e172448`](https://github.com/stdlib-js/stdlib/commit/e1724483c89513382e2ec42ab45b638c122ae549) - **docs:** add `entropy` property docs to `stats/base/dists/invgamma/ctor` [(#15598)](https://github.com/stdlib-js/stdlib/pull/15598) _(by Philipp Burckhardt)_
@@ -1180,7 +1342,7 @@ A total of 32 issues were closed in this release:
 
 ### Contributors
 
-A total of 46 people contributed to this release. Thank you to the following contributors:
+A total of 56 people contributed to this release. Thank you to the following contributors:
 
 -   ANKIT SINGH YADAV
 -   Aryan Sharma
@@ -1193,10 +1355,14 @@ A total of 46 people contributed to this release. Thank you to the following con
 -   Devansh Patel
 -   Divyanshu
 -   Guneet Gill
+-   Hardik Gupta
+-   Hayabusa
+-   ItsAbir005
 -   Jannatul Mawa
 -   JoyBoy
 -   Kamal Singh Rautela
 -   Karan Anand
+-   Karan Gupta
 -   Kaustubh Patange
 -   LZYCODEr
 -   Loay Ahmed
@@ -1214,18 +1380,24 @@ A total of 46 people contributed to this release. Thank you to the following con
 -   Prashant Kumar Yadav
 -   Prathamesh Kalshetti
 -   Pratik
+-   RONAK CHAKRAWATI
+-   Razeen Shaheed
 -   Sachin Pangal
 -   Samarth Kolarkar
+-   Sharman1661
 -   Shubham
 -   Siddhartha Mondal
+-   Subham Mahapatra
 -   Uday Kakade
 -   Ujjwal Verma
 -   Vipeen Kumar
 -   Vishal Gaikwad
 -   Vishal..
 -   Vivek Maurya
+-   Yug Bhatia
 -   Yuvi Mittal
 -   anee3
+-   harsh-thakkar7
 -   orthodox-64
 -   travisBREAKS
 
